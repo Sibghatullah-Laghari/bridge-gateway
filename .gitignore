@@ -35,7 +35,7 @@ nbproject/private/
 *.ear
 hs_err_pid*.log
 
-# Environment files and local secrets
+# Environment files and local secrets:-
 .env
 .env.*
 !.env.example
